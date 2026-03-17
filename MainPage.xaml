@@ -1,0 +1,36 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="_7btm.MainPage">
+
+    <VerticalStackLayout Padding="30" Spacing="25" HorizontalOptions="Center" VerticalOptions="Center">
+
+        <Label x:Name="lblEstado" 
+               Text="SISTEMA APAGADO" 
+               FontSize="24" 
+               FontAttributes="Bold"
+               HorizontalTextAlignment="Center"
+               TextColor="Gray"/>
+
+        <Frame CornerRadius="150" 
+               HeightRequest="300" 
+               WidthRequest="300" 
+               Padding="0" 
+               IsClippedToBounds="True"
+               HasShadow="True">
+            <Image x:Name="bombilloImage"
+                   Source="apagado.png"
+                   Aspect="AspectFit" />
+        </Frame>
+
+        <Button x:Name="btnAccion"
+                Text="ENCENDER"
+                BackgroundColor="#2196F3"
+                TextColor="White"
+                FontSize="18"
+                CornerRadius="20"
+                Clicked="OnBotonClicked_Switch" />
+
+    </VerticalStackLayout>
+
+</ContentPage>
